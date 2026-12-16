@@ -162,18 +162,6 @@
 | **📊 Data Engineering** | ![Dask](https://img.shields.io/badge/Dask-FDA061?style=flat-square) ![Polars](https://img.shields.io/badge/Polars-CD792C?style=flat-square) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Scrapy](https://img.shields.io/badge/Scrapy-60a839?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) |
 
 </div>
-
----
-
-<!-- ACTIVITY -->
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=israrhussain20110&bg_color=ffffff&color=1a3a5c&line=2aa889&point=0f172a&area=true&hide_border=true&area_color=2aa88920" width="100%"/>
-
-</div>
-
 ---
 
 <!-- CURRENTLY BUILDING -->
